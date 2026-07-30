@@ -1,0 +1,35 @@
+:root{
+    --main-bg:#131313;
+    --primary:#07e79d;
+    --primary-hover:#03c585;
+    --secondary:#1ec8f3;
+    --secondary-hover:#0eb0d8;
+    --border:#4e4e4e;
+    --card-con:#2c2c2c;
+    --text:#f1f1f1;
+    --muted-text:#c9c9c9e3;
+    --muted-icon:#504f4f;
+    --muted-icon-hover:#636161;
+    --filter-bg:#494949cc;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    transition: 0.7s ease;
+    background: var(--main-bg);
+}
+
+.content-wrap{
+    width: 100%;
+    padding: 1rem 2rem;
+    color: var(--text);
+    font-family: "Inter";
+}
