@@ -1,4 +1,4 @@
-# 💰 Expense Tracker
+# 💰 ExpensesFLow
 
 A simple and clean web-based expense tracker that helps you monitor your personal budget, add transactions, and see a breakdown of your spending per category.
 
